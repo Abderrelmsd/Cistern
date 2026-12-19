@@ -1,0 +1,14 @@
+# Changelog
+
+All notable changes to Cistern are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/). While the major version is 0, a minor version can contain breaking changes.
+
+## [Unreleased]
+
+### Added
+
+- GitHub Actions workflow that restores, builds, tests and packs on every push and pull request.
+- `SECURITY.md` and this changelog.
+
+## [0.1.0]
+
+The version current when this repository was made public. Earlier history was not kept in this file.

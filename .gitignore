@@ -9,3 +9,4 @@ artifacts/
 .dotnet-home/
 .nuget/
 .claude/
+BenchmarkDotNet.Artifacts/
