@@ -7,7 +7,7 @@ Use it to make your data searchable without running a separate search server, wh
 ## Install
 
 ```bash
-dotnet add package Cistern
+dotnet add package abderrelmsd.Cistern
 ```
 
 ## Quick start
