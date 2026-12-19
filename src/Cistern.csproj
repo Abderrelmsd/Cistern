@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/Abderrelmsd/Cistern</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Abderrelmsd/Cistern</PackageProjectUrl>
-    <PackageId>abderrelmsd.Cistern</PackageId>
+    <PackageId>Abderrelmsd.Cistern</PackageId>
     <Description>High-throughput buffered indexing pipeline with a swappable backing store (Postgres full-text search for v1).</Description>
     <PackageTags>dotnet;csharp;search;indexing;postgresql;full-text-search</PackageTags>
     <RootNamespace>Cistern</RootNamespace>
@@ -14,7 +14,7 @@
     <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
     <PackageReference Include="Npgsql" Version="10.0.3" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.12" />
-    <PackageReference Include="abderrelmsd.Bedrock" Version="0.4.1" />
+    <PackageReference Include="Abderrelmsd.Bedrock" Version="0.4.1" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Cistern.Tests" />
