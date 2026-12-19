@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Cistern</PackageProjectUrl>
     <PackageId>Cistern</PackageId>
     <Description>High-throughput buffered indexing pipeline with a swappable backing store (Postgres full-text search for v1).</Description>
+    <PackageTags>dotnet;csharp;search;indexing;postgresql;full-text-search</PackageTags>
     <RootNamespace>Cistern</RootNamespace>
   </PropertyGroup>
   <ItemGroup>

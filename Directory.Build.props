@@ -13,6 +13,7 @@
   <PropertyGroup Condition="!$(MSBuildProjectName.EndsWith('.Tests'))">
     <Version>0.1.0</Version>
     <Authors>Abderrahmane El Massaoudi</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryType>git</RepositoryType>
     <IsPackable>true</IsPackable>
